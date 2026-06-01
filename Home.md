@@ -11,6 +11,7 @@
 - [Features](#features)
 - [Installation](#installation)
 - [Documentation](#documentation)
+- [Wiki](#wiki)
 - [Version & Changelog](#version--changelog)
 - [Credits & Notes](#credits--notes)
 
@@ -75,6 +76,10 @@ For developers and advanced users, here is a summary of the technical implementa
 
 > ℹ️ For full JSON schemas and API references, please refer to the `/docs` folder in this repository.
 
+## Wiki
+Here is some pages for you to get started reading and adventuring
+- [Biomes](URL)
+- [Entities](URL)
 ---
 
 ## 📋 Version & Changelog

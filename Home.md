@@ -129,7 +129,3 @@ Here are some pages for you to get started reading and adventuring:
 | **Warning** | This add-on is in active development. Always backup your worlds before installing new mods. |
 
 > 📁 **A sneak peek for what is coming is in the docs.**
-
----
-
-*Made with ❤️ by Swordspark Games*

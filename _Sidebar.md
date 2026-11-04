@@ -8,4 +8,4 @@
 * [Entities](url)
   * [Sovereign Chorus Enderman](url)
 * [Blocks](url)
-* [Flora](url)
+* [Flora](https://github.com/CoderForkle54/End-Expansion-Add-On/wiki/Flora)

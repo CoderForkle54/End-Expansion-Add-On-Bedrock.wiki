@@ -9,3 +9,4 @@
   * [Sovereign Chorus Enderman](https://github.com/CoderForkle54/End-Expansion-Add-On/wiki/Sovereign-Chorus-Enderman)
 * [Blocks](url)
 * [Flora](https://github.com/CoderForkle54/End-Expansion-Add-On/wiki/Flora)
+***
